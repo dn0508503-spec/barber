@@ -82,10 +82,10 @@ export default function Navbar() {
             <Bell size={17} />
             {activeCount > 0 && <span className="dot-badge">{activeCount}</span>}
           </Link>
+<Link to="/admin" className="icon-btn" aria-label="Admin" title="Admin Panel">
+  <Shield size={17} />
+</Link>
 
-          <Link to="/admin" className="icon-btn desktop-only-flex" aria-label="Admin" title="Admin Panel">
-            <Shield size={17} />
-          </Link>
 
           <Link to="/booking" className="btn btn-primary btn-sm topbar-book-btn">
             <CalendarCheck size={15} />
